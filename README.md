@@ -167,7 +167,7 @@ To become **Config Clients**, each microservice needs to:
     ./mvnw spring-boot:run
     ```
     ```bash
-    cd services/user-service
+    cd services/department-service
     ./mvnw spring-boot:run
     ```
 3.  **Observe the logs:** Look for logs in the `user-service` startup indicating it is fetching configuration from the Config Server.
